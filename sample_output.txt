@@ -1,0 +1,25 @@
+Command:
+
+python3 app.py --demo --show-context
+
+Output:
+
+User: How can /dev/color help me develop my career?
+Retrieved: Entry 2 (score 8.526), Entry 1 (score 2.350), Entry 10 (score 1.514)
+Bot: /dev/color helps members develop their careers through community support, professional development, networking, accountability, peer mentorship, workshops, access to opportunities, and programs such as A* that help software engineers set and achieve ambitious career goals with a squad.
+
+[Entry 2]
+
+
+User: How can I contribute to /dev/color?
+Retrieved: Entry 6 (score 3.673), Entry 1 (score 1.138), Entry 4 (score 1.111)
+Bot: You can contribute by becoming a member, supporting or donating to the organization, becoming a corporate or mission partner, sponsoring programs or events, hosting community gatherings, amplifying /dev/color's work, and participating in the community.
+
+[Entry 6]
+
+
+User: In which cities is /dev/color located?
+Retrieved: Entry 8 (score 5.183), Entry 1 (score 1.138), Entry 4 (score 1.111)
+Bot: /dev/color has had chapter-city activity in San Francisco, New York, Atlanta, and Seattle.
+
+[Entry 8]
